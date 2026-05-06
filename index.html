@@ -5,36 +5,124 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Eco Bottle</title>
     <style>
+      body {
+  margin: 0;
+  padding: 0;
+}
         table,th,td{
             border: thin double black;
         }
         pre{
             font-family: 'Times New Roman', Times, serif;
         }
+        img{
+          padding:20px;
+        }
+        .main{
+        
+          border: 3px solid;
+          border-image:linear-gradient(to right, yellow, green, blue) 1;
+          margin:0 20px 20px 20px;
+        }
+        #rev{
+          color:yellow;
+        }
+        a{
+          color:blue;
+          font-size: 20px;
+        }
+        .yellow{
+          color:yellow;
+        }
+        .customer{
+          padding-left:30px;
+        }
+        .names{
+          padding-left:300px;
+        }
+        
+        .heading{
+      color:white;
+    }
+
+    .video-section {
+  position: relative;
+  height: 50vh; /* or 100vh if full screen */
+  margin: 0;
+  padding: 0;
+}
+
+/* VIDEO AS BACKGROUND */
+.bg-video {
+  position:absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 228%;
+  object-fit: cover;
+  z-index: -1; /* pushes video behind */
+}
+
+
+
     </style>
   </head>
   <body>
+    <div class="video-section">
+  
+  <video autoplay muted loop class="bg-video">
+    <source src="https://cdn.pixabay.com/video/2024/02/06/199596-910653729_large.mp4" type="video/mp4">
+  </video>
+    <div class="main">
     <nav id="nav">
-      <a href="#abt">About</a>| 
-      <a href="#fea">Features</a>|
-      <a href="#spec">Specifications</a>| 
-      <a href="#gall">Gallery</a>|
-      <a href="#rev">Reviews</a>| 
-      <a href="#faq">FAQ</a>|
-      <a href="#contact">Contact</a>
+      <span class="yellow"><a href="#abt">About</a>| </span>
+      <span class="yellow"><a href="#fea">Features</a>| </span>
+      <span class="yellow"><a href="#spec">Specifications</a>| </span>
+      <span class="yellow"><a href="#gall">Gallery</a>| </span>
+      <span class="yellow"><a href="#rev">Reviews</a>| </span>
+      <span class="yellow"><a href="#faq">FAQ</a>| </span>
+      <span class="yellow"><a href="#contact">Contact</a>
     </nav>
 
     <!-- Eco Bottle -->
     <div>
     <section id="eco">
-      <h1>EcoBottle</h1>
-      <h2>Stay hydrated, Save the Planet</h2>
+      <h1 class="heading">EcoBottle</h1>
+      <h2 class="heading">Stay hydrated, Save the Planet</h2>
      <a href="#"><u>Order Now</u></a>
-     <marquee><p>  🎉Big Summer Sale! Get your EcoBottle now for just $15 – Limited Time Offer! 🎉 </p></marquee>
+     <marquee><p class="heading">  🎉Big Summer Sale! Get your EcoBottle now for just $15 – Limited Time Offer! 🎉 </p></marquee>
       
       </div>
     </section>
+<!-- Gallery -->
+     <div id="gall">
+    <section >
+      <h2 class="heading">Gallery</h2>
+      <span>
+        <img src="https://hips.hearstapps.com/hmg-prod/images/701/indestructable-hydro-flask-water-bottles-black-friday-1511616967.jpg?crop=1xw:0.786xh;center,top&resize=1200:*" alt="bottles" width="16%" height="260px">
+        <img src="https://pinaywise.com/wp-content/uploads/2024/02/Hydro-Flask-Wide-Mouth-with-Straw-2048x2048.jpg" alt="bottle" width= "16%" height="20%">
+        <img src="https://i.pinimg.com/736x/d9/8b/ea/d98beaeeb12e2a789dd80e0aaec4d5aa.jpg" alt="ecobottle" width= "16%" height="20%">
+        <img src="https://content.backcountry.com/images/items/large/HYF/HYFZ01H/GOJ_D1.jpg" alt="ecobottle" width= "16%" height="20%">
+        <img src="https://www.brainiacsbest.com/content/images/size/w600/2023/07/Hydro-Flask-Wide-Mouth-Straw-Lid-32-oz.--2-.jpg" alt="ecobottle" width= "16%" height="20%">
+      </span>
+    </section>
+    </div>
+    </div>
+     <div>
+        <!-- Customer Reviews -->
+     
+    <section id="rev">
+      <h2 class="customer">Customer Reviews</h2>
+      <pre>       Best water bottle I've ever owned!</pre>
+      <i class="names">Sarah</i><br><br>
 
+      <pre>       Keeps my drinks cold for hours.</pre>
+      <i class="names">James</i>
+      
+      
+    </section>
+    </div>
+    
     <!-- About -->
      <div>
     <section id="abt">
@@ -83,44 +171,19 @@
     </table>
     </section>
     </div>
-    <!-- Gallery -->
-     <div>
-    <section id="gall">
-      <h2>Gallery</h2>
-      <span>
-        <img src="https://hips.hearstapps.com/hmg-prod/images/701/indestructable-hydro-flask-water-bottles-black-friday-1511616967.jpg?crop=1xw:0.786xh;center,top&resize=1200:*" alt="bottles" width="150" height="150">
-        <img src="https://pinaywise.com/wp-content/uploads/2024/02/Hydro-Flask-Wide-Mouth-with-Straw-2048x2048.jpg" alt="bottle" width="150" height="150">
-        <img src="https://i.pinimg.com/736x/d9/8b/ea/d98beaeeb12e2a789dd80e0aaec4d5aa.jpg" alt="ecobottle" width="150" height="150">
-        <img src="https://content.backcountry.com/images/items/large/HYF/HYFZ01H/GOJ_D1.jpg" alt="ecobottle" width="150" height="150">
-        <img src="https://www.brainiacsbest.com/content/images/size/w600/2023/07/Hydro-Flask-Wide-Mouth-Straw-Lid-32-oz.--2-.jpg" alt="ecobottle" width="150" height="150">
-      </span>
-    </section>
-    </div>
+    
     <!-- Watch Our Product In Action -->
      <div>
     <section>
       <h2>Watch Our Product In Action</h2>
-      <p>Discover how Ecobottle keeps your drinks fresh and helps save the planet!</p>
-      <video width="770" controls autoplay muted>
-        <source src="https://cdn.pixabay.com/video/2024/02/06/199596-910653729_large.mp4" type="video/mp4">
+      <p>🎥Discover how Ecobottle keeps your drinks fresh and helps save the planet!</p>
+      <video class="video" width="770" controls autoplay muted>
+        <source src="" type="video/mp4">
     </video>
     <p><b>Tagline:</b>"EcoBottle - Hydration Meets Sustainability</p>
     </section>
     </div>
-    <div>
-        <!-- Customer Reviews -->
-     
-    <section id="rev">
-      <h2>Customer Reviews</h2>
-      <pre>       Best water bottle I've ever owned!</pre>
-      -<i>Sarah</i><br><br>
-
-      <pre>       Keeps my drinks cold for hours.</pre>
-      -<i>James</i>
-      
-      
-    </section>
-    </div>
+   
 
     <div>
         <!-- Frequently Asked Questions -->
